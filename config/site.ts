@@ -1,0 +1,3 @@
+// config/site.ts
+
+export {};

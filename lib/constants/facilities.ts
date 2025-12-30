@@ -1,0 +1,20 @@
+// lib/constants/facilities.ts
+export const FACILITIES = [
+  { id: 'wifi', label: 'WiFi', icon: '📶' },
+  { id: 'ac', label: 'AC', icon: '❄️' },
+  { id: 'parkir', label: 'Parkir', icon: '🅿️' },
+  { id: 'laundry', label: 'Laundry', icon: '👕' },
+  { id: 'dapur', label: 'Dapur', icon: '🍳' },
+  { id: 'tv', label: 'TV', icon: '📺' },
+  { id: 'kulkas', label: 'Kulkas', icon: '🧊' },
+  { id: 'kamar_mandi_dalam', label: 'Kamar Mandi Dalam', icon: '🚿' },
+  { id: 'kamar_mandi_luar', label: 'Kamar Mandi Luar', icon: '🚽' },
+  { id: 'listrik', label: 'Listrik', icon: '⚡' },
+  { id: 'air_pdam', label: 'Air PDAM', icon: '💧' },
+  { id: 'keamanan', label: 'Keamanan 24 Jam', icon: '👮' },
+  { id: 'cctv', label: 'CCTV', icon: '📹' },
+  { id: 'taman', label: 'Taman', icon: '🌳' },
+  { id: 'kolam_renang', label: 'Kolam Renang', icon: '🏊' },
+  { id: 'gym', label: 'Gym', icon: '💪' },
+  { id: 'ruang_tamu', label: 'Ruang Tamu', icon: '🛋️' },
+] as const;
